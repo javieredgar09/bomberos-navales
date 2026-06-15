@@ -1,0 +1,328 @@
+/* ==========================================================================
+   BOMBEROS NAVALES DEL PERÚ — PANEL ADMINISTRATIVO PROFESIONAL V2026
+   Clean & Corporate Design System
+   ========================================================================== */
+
+:root {
+  --admin-bg: #f8fafc;
+  --admin-sidebar-bg: #0f172a;
+  --admin-card-bg: #ffffff;
+  --admin-border: #e2e8f0;
+  --admin-text-main: #1e293b;
+  --admin-text-muted: #64748b;
+  --admin-text-white: #ffffff;
+  --primary-red: #c62828;
+  --primary-red-hover: #b71c1c;
+  --primary-red-subtle: rgba(198, 40, 40, 0.08);
+}
+
+/* Base Body Override */
+body.admin-body {
+  background-color: var(--admin-bg) !important;
+  color: var(--admin-text-main) !important;
+  font-family: 'Hanken Grotesk', 'Inter', system-ui, sans-serif !important;
+}
+
+/* Cards & Panels */
+.titanium-card {
+  background: var(--admin-card-bg) !important;
+  border: 1px solid var(--admin-border) !important;
+  border-radius: 12px !important;
+  padding: 1.75rem !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03) !important;
+  color: var(--admin-text-main) !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.titanium-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Header & Text colors in admin */
+.titanium-card h4,
+.titanium-card h3,
+.titanium-card h2,
+.titanium-card .text-white,
+h4.text-white,
+h2.text-white {
+  color: var(--admin-text-main) !important;
+}
+
+.titanium-card .text-silver,
+.text-silver,
+label.text-silver {
+  color: var(--admin-text-muted) !important;
+  opacity: 1 !important;
+}
+
+.titanium-card .mono-font.text-silver {
+  color: var(--admin-text-muted) !important;
+  opacity: 0.8 !important;
+}
+
+/* Tables Styles */
+.table-tactical {
+  color: var(--admin-text-main) !important;
+  background-color: var(--admin-card-bg) !important;
+  border-color: var(--admin-border) !important;
+}
+
+.table-tactical th {
+  background: #f1f5f9 !important;
+  border-bottom: 2px solid var(--admin-border) !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  color: var(--admin-text-main) !important;
+  font-weight: 700 !important;
+  font-size: 0.78rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  padding: 14px 16px !important;
+}
+
+.table-tactical td {
+  border-bottom: 1px solid var(--admin-border) !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  color: var(--admin-text-main) !important;
+  padding: 14px 16px !important;
+  background-color: var(--admin-card-bg) !important;
+}
+
+.table-tactical tr:hover td {
+  background: #f8fafc !important;
+}
+
+/* Inputs & Form Controls */
+.form-tactical-control {
+  background: #ffffff !important;
+  border: 1.5px solid #cbd5e1 !important;
+  color: var(--admin-text-main) !important;
+  border-radius: 8px !important;
+  padding: 0.7rem 1rem !important;
+  font-size: 0.9rem !important;
+}
+
+.form-tactical-control:focus {
+  background: #ffffff !important;
+  border-color: var(--primary-red) !important;
+  color: var(--admin-text-main) !important;
+  box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.12) !important;
+}
+
+.form-tactical-control::placeholder {
+  color: #94a3b8 !important;
+}
+
+select.form-tactical-control {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23334155' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 1rem center !important;
+  background-size: 16px 12px !important;
+  padding-right: 2.5rem !important;
+}
+
+/* Sidebar Styling */
+.admin-sidebar {
+  background: var(--admin-sidebar-bg) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 4px 0 24px rgba(15, 23, 42, 0.05) !important;
+}
+
+.admin-sidebar .nav-link {
+  color: #94a3b8 !important;
+  font-family: 'Hanken Grotesk', system-ui, sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  padding: 0.85rem 1.75rem !important;
+  border-left: 4px solid transparent !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.admin-sidebar .nav-link span.material-symbols-outlined {
+  font-size: 1.25rem !important;
+  opacity: 0.7 !important;
+}
+
+.admin-sidebar .nav-link:hover {
+  color: var(--admin-text-white) !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.admin-sidebar .nav-link:hover span.material-symbols-outlined {
+  opacity: 1 !important;
+}
+
+.admin-sidebar .nav-link.active {
+  color: var(--admin-text-white) !important;
+  background: var(--primary-red) !important;
+  border-left-color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.admin-sidebar .nav-link.active span.material-symbols-outlined {
+  opacity: 1 !important;
+  font-variation-settings: 'FILL' 1 !important;
+}
+
+/* Badges */
+.badge-tactical {
+  font-size: 0.7rem !important;
+  padding: 0.35em 0.8em !important;
+  font-weight: 600 !important;
+  border-radius: 9999px !important;
+}
+
+.badge-tactical-success {
+  background-color: #dcfce7 !important;
+  color: #166534 !important;
+  border: 1px solid #bbf7d0 !important;
+}
+
+.badge-tactical-error {
+  background-color: #fee2e2 !important;
+  color: #991b1b !important;
+  border: 1px solid #fecaca !important;
+}
+
+.badge-tactical-warning {
+  background-color: #fef9c3 !important;
+  color: #854d0e !important;
+  border: 1px solid #fef08a !important;
+}
+
+/* Buttons */
+.btn-tactical-primary {
+  background: var(--primary-red) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  border: none !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.15) !important;
+}
+
+.btn-tactical-primary:hover {
+  background: var(--primary-red-hover) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 16px rgba(198, 40, 40, 0.25) !important;
+}
+
+.btn-tactical-outline {
+  border: 1.5px solid var(--primary-red) !important;
+  background: transparent !important;
+  color: var(--primary-red) !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+}
+
+.btn-tactical-outline:hover {
+  background: var(--primary-red) !important;
+  color: white !important;
+  transform: translateY(-1px) !important;
+}
+
+.btn-tactical-secondary {
+  border: 1.5px solid #cbd5e1 !important;
+  background: transparent !important;
+  color: #475569 !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+}
+
+.btn-tactical-secondary:hover {
+  background: #f1f5f9 !important;
+  border-color: #94a3b8 !important;
+  color: #1e293b !important;
+}
+
+/* Top bar customization */
+.admin-top-bar {
+  background: #ffffff !important;
+  border-bottom: 1px solid var(--admin-border) !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.02) !important;
+}
+
+.admin-top-bar .text-white {
+  color: var(--admin-text-main) !important;
+}
+
+.admin-top-bar .text-silver {
+  color: var(--admin-text-muted) !important;
+}
+
+/* Breadcrumbs in Admin */
+.breadcrumb-item a {
+  color: var(--admin-text-muted) !important;
+}
+
+.breadcrumb-item.active {
+  color: var(--primary-red) !important;
+  font-weight: 600 !important;
+}
+
+/* DataTables over-styling for light mode */
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_processing,
+.dataTables_wrapper .dataTables_paginate {
+  color: var(--admin-text-muted) !important;
+  font-size: 0.85rem !important;
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+  background: transparent !important;
+  border: 1px solid var(--admin-border) !important;
+  color: var(--admin-text-muted) !important;
+  border-radius: 6px !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+  background: var(--primary-red) !important;
+  color: white !important;
+  border-color: var(--primary-red) !important;
+}
+
+/* KPIs specific spacing and colors */
+.titanium-card .font-display.fw-extrabold.text-primary-red {
+  color: var(--primary-red) !important;
+}
+
+.titanium-card .material-symbols-outlined.text-primary-red {
+  color: var(--primary-red) !important;
+  opacity: 0.85 !important;
+}
+
+/* Grid helper for forms */
+.text-xs {
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+  display: inline-block !important;
+}
+
+/* Custom login layout overrides */
+.admin-login-body {
+  background-color: var(--admin-bg) !important;
+}
+
+.admin-login-card {
+  background: #ffffff !important;
+  border: 1px solid var(--admin-border) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02) !important;
+  border-radius: 16px !important;
+}
